@@ -9,6 +9,7 @@ Ahmet Yesevi Üniversitesi OYS (Öğrenci Yönetim Sistemi) üzerindeki ders iç
 - Soruların doğru cevaplarını işaretli olarak gösterir
 - Başlıkları otomatik numaralandırır
 - Arka planda çalışarak toplu PDF oluşturur
+- Tüm PDF'leri tek bir dosyada birleştirebilir
 
 ## Kurulum
 
@@ -25,9 +26,21 @@ pip install -r requirements.txt
 
 ## Kullanım
 
+### PDF Dışa Aktarma
+
 ```bash
 python main.py
 ```
+
+### PDF Birleştirme
+
+Tüm PDF'leri tek bir dosyada birleştirmek için:
+
+```bash
+python merge.py
+```
+
+Bu komut `pdf_output` klasöründeki tüm PDF'leri `000_Birlestirilmis_Ders_Icerigi.pdf` adıyla birleştirir.
 
 ### Adımlar
 
@@ -75,6 +88,7 @@ Doğru Cevap: C
 - selenium
 - webdriver-manager
 - requests
+- pypdf
 
 ## Sorumluluk Reddi
 
