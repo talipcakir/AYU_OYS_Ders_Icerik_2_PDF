@@ -4,7 +4,16 @@ pdf_output klasöründeki tüm PDF dosyalarını tek bir PDF olarak birleştirir
 """
 
 import os
+import re
 from pypdf import PdfReader, PdfWriter
+
+
+def natural_sort_key(filename):
+    """Doğal sıralama için key fonksiyonu (1, 2, 10 şeklinde sıralar)"""
+    return [
+        int(text) if text.isdigit() else text.lower()
+        for text in re.split(r'(\d+)', filename)
+    ]
 
 # PDF'lerin bulunduğu klasör
 PDF_OUTPUT_FOLDER = "./pdf_output"
@@ -31,8 +40,8 @@ def merge_pdfs():
         print("Hata: Birleştirilecek PDF dosyası bulunamadı!")
         return
 
-    # Dosya adına göre sırala (numaralı dosyalar doğru sırada olacak)
-    pdf_files.sort()
+    # Dosya adına göre doğal sırala (1, 2, 10 şeklinde)
+    pdf_files.sort(key=natural_sort_key)
 
     print("=" * 60)
     print("PDF Birleştirici")
