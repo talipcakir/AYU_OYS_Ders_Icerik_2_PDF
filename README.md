@@ -76,6 +76,18 @@ Doğru Cevap: C
 - webdriver-manager
 - requests
 
+## Sorumluluk Reddi
+
+Bu araç yalnızca kişisel kullanım ve eğitim amaçlı geliştirilmiştir. Bu script kullanılarak erişilen, indirilen veya PDF'e dönüştürülen içerikler telif hakkı, fikri mülkiyet veya diğer yasal korumalar altında olabilir.
+
+**Kullanıcı olarak:**
+- İçeriklerin telif hakkı durumunu kontrol etmek sizin sorumluluğunuzdadır
+- İçerikleri izinsiz kopyalama, çoğaltma veya dağıtma yasak olabilir
+- Bu aracın kullanımından doğabilecek tüm yasal sorumluluklar kullanıcıya aittir
+- Geliştirici(ler), bu aracın kötüye kullanımından kaynaklanan herhangi bir zarardan sorumlu tutulamaz
+
+Bu aracı kullanarak yukarıdaki koşulları kabul etmiş sayılırsınız.
+
 ## Lisans
 
 MIT
